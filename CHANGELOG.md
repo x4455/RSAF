@@ -7,6 +7,24 @@
     to update the actual links at the bottom of the file.
 -->
 
+### Version 4.22
+
+* Update rclone to 1.76.1 ([PR #368])
+
+### Version 4.21
+
+* Update golang to 1.27.5 ([PR #367])
+  * Includes post-quantum cryptography-related improvements for TLS.
+
+### Version 4.20
+
+* Respect Android's setting for whether to temporarily show the last character when typing in a password field ([PR #365])
+* Update dependencies ([PR #366])
+
+### Version 4.19
+
+* Update `golang.org/x/crypto` library to support `mldsa44-ed25519` SSH keys ([PR #363])
+
 ### Version 4.18
 
 * Move VFS cache directory out of Android's cache directory ([Issue #356], [PR #357])
@@ -850,3 +868,8 @@
 [PR #353]: https://github.com/chenxiaolong/RSAF/pull/353
 [PR #357]: https://github.com/chenxiaolong/RSAF/pull/357
 [PR #358]: https://github.com/chenxiaolong/RSAF/pull/358
+[PR #363]: https://github.com/chenxiaolong/RSAF/pull/363
+[PR #365]: https://github.com/chenxiaolong/RSAF/pull/365
+[PR #366]: https://github.com/chenxiaolong/RSAF/pull/366
+[PR #367]: https://github.com/chenxiaolong/RSAF/pull/367
+[PR #368]: https://github.com/chenxiaolong/RSAF/pull/368

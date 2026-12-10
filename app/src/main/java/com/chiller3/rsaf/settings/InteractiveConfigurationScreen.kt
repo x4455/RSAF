@@ -110,7 +110,7 @@ fun InteractiveConfigurationScreen(
         backIsExit = true,
         contentWindowInsets = ScaffoldDefaults.contentWindowInsets.union(WindowInsets.ime),
     ) { params ->
-        question?.let { (error, option) ->
+        question?.let { [error, option] ->
             InteractiveConfigurationContent(
                 loading = loading,
                 error = error,
@@ -414,7 +414,7 @@ private fun AnswerTextField(
             textObfuscationMode = if (showPassword) {
                 TextObfuscationMode.Visible
             } else {
-                TextObfuscationMode.RevealLastTyped
+                TextObfuscationMode.System
             },
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
         )
